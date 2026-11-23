@@ -16,7 +16,7 @@
 
 ## 📸 界面预览
 
-![Senyux Web 图片转换器 界面截图](./screenshot.png)
+![Senyux Web 图片转换器 界面截图](./screenshot.avif)
 
 
 
