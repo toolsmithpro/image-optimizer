@@ -24,8 +24,7 @@
 
 
 ### 安装与运行
-*   [从页面下载Image Optimizer](https://www.jdeploy.com/gh/toolsmithpro/image-optimizer)
-*   或直接从本页的[Releases](https://github.com/toolsmithpro/image-optimizer/releases)中下载可执行文件 (macOS/Windows/Linux)
+*   直接从本页的[Releases](https://github.com/toolsmithpro/image-optimizer/releases)中下载可执行文件 (macOS/Windows/Linux)
 
 ## 🛠️ 使用方法
 
