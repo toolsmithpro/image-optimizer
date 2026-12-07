@@ -1,0 +1,5 @@
+imagify.avif.AvifImageReaderSpi
+imagify.webp.WebpImageReaderSpi
+imagify.jpeg.JpegImageReaderSpi
+imagify.ico.IcoImageReaderSpi
+imagify.svg.SvgImageReaderSpi

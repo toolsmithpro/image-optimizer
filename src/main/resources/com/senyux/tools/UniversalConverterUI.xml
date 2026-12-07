@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE column-panel SYSTEM "sierra.dtd">
+
+<column-panel spacing="8" padding="8" opaque="true">
+	<!-- Block1:Input files -->
+	<row-panel spacing="8" weight="0.7">
+		<column-panel weight="0.75">
+			<label name="dndLabel" text="dndLabel.text" horizontalAlignment="center" />
+			<scroll-pane border="#c0c0c0, 1, solid, 16" weight="1">
+				<list name="fileList" selectionMode="multiple-interval-selection" border="#008000, 2, dashed, 16" />
+			</scroll-pane>
+			<label name="pathsLabel" text="pathsLabel.text" foreground="#ff0000" visible="false" horizontalAlignment="center" />
+		</column-panel>
+
+		<column-panel spacing="8" weight="0.25">
+			<text-pane name="textPane" text="textPane.text" visible="false" horizontalAlignment="center"/>
+			<spacer weight="0.1" />
+			<button name="filesButton" text="filesButton.text" weight="0.2" />
+			<button name="folderButton" text="folderButton.text" weight="0.2" />
+			<spacer weight="0.1" />
+			<button name="removeButton" text="removeButton.text" weight="0.2" />
+			<button name="clearButton" text="clearButton.text" weight="0.2" />
+			<spacer weight="0.2" />
+		</column-panel>
+	</row-panel>
+
+	<!-- Block2:Output Directory -->
+	<column-panel title="output.title" border="#c0c0c0, 1, solid, 10">
+		<row-panel spacing="8" padding="4">
+			<text-field name="outputField" placeholderText="outputField.placeholder" weight="0.75" />
+			<button name="outputDirButton" text="outputDirButton.text" weight="0.25" />
+		</row-panel>
+	</column-panel>
+
+	<!-- Block3:Options & Settings -->
+	<column-panel>
+		<row-panel spacing="4" padding="4">
+			<row-panel spacing="4" padding="4" title="options.title" border="#c0c0c0, 1, solid, 10" weight="0.75">
+				<column-panel>
+					<radio-button name="webpRadio" text="webpRadio.text" group="options" selected="true" />
+					<radio-button name="avifRadio" text="avifRadio.text" group="options" />
+					<radio-button name="pngRadio" text="pngRadio.text" group="options" />
+				</column-panel>
+				<spacer weight="1" />
+				<column-panel>
+					<check-box name="openDirCheckbox" text="openDir.text" selected="true" />
+					<spacer weight="1" />
+				</column-panel>
+			</row-panel>
+			<column-panel title="settings.title" spacing="10" padding="4" border="#c0c0c0, 1, solid, 10" weight="0.25">
+				<toggle-button name="themesButton" text="themesButton.Light" />
+				<button name="aboutButton" text="aboutButton.text" />
+			</column-panel>
+		</row-panel>
+	</column-panel>
+
+	<!-- Block4:Execution & Status -->
+	<column-panel spacing="12" padding="8" weight="0.3">
+		<row-panel weight="0.5">
+			<spacer weight="0.2" />
+			<button name="startButton" text="startButton.text" enabled="false" weight="0.5" />
+			<activity-indicator name="activityIndicator" indicatorStyle="large" weight="0.2" />
+			<spacer weight="0.1" />
+		</row-panel>
+		<label name="statusLabel" text="statusLabel.text" />
+		<stack-panel weight="0.5">
+			<progress-bar name="taskProgressBar" />
+		</stack-panel>
+	</column-panel>
+
+</column-panel>

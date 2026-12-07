@@ -1,0 +1,4 @@
+imagify.avif.AvifImageWriterSpi
+imagify.webp.WebpImageWriterSpi
+imagify.jpeg.JpegImageWriterSpi
+imagify.ico.IcoImageWriterSpi

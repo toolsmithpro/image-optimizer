@@ -1,5 +1,5 @@
 
-# Web 图片转换器 (Image Optimizer)
+# Web 图片优化器 (Image Optimizer)
 
 一个轻量、高效且带有图形界面的 Web 图片格式转换与压缩工具。支持将图片批量转换为 WebP 或 AVIF 格式，或使用 TinyPNG 级别的算法进行 PNG 量化压缩，帮助网站和开发者大幅提升加载速度，节省带宽。
 
@@ -35,3 +35,21 @@
     *   `JPEG/PNG 转 AVIF 格式`
     *   `PNG 量化压缩 (TinyPNG)`
 4.  **开始转换**：点击底部的“开始转换”按钮，等待进度条走完即可。勾选“转换后打开输出目录”可快速查看结果。
+
+
+## 🤝 特别感谢
+
+本项目用到了以下开源项目/代码。
+
+1. Apache-2.0 license：https://github.com/HTTP-RPC/Sierra (`Declarative UI for Java Swing`)
+2. Apache-2.0 license：https://github.com/Valkryst/JPathList (`Swing component designed to drag files and directories into the list`)
+3. BSD-3-Clause license：https://github.com/haraldk/TwelveMonkeys (`Additional plug-ins and extensions for Java's ImageIO`)
+4. MIT license：https://github.com/teletha/imagify (`AVIF, WebP and JPEG are encoded and decoded by native libraries`)
+5. LGPL 3.0 license：https://mvnrepository.com/artifact/org.jpedal/OpenViewerFX/6.6.14 (`PNG进行类似TinyPNG的量化压缩`)
+
+## 📄 开源协议
+
+本项目基于 [Apache-2.0 license](LICENSE) 协议开源。
+
+---
+*如果你觉得这个工具对你有帮助，欢迎给个 Star ⭐️！*
